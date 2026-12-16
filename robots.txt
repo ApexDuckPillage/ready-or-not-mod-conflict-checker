@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://apexduckpillage.github.io/ready-or-not-mod-conflict-checker/sitemap.xml
